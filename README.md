@@ -7,7 +7,7 @@ My goal is to become an AWS Certified Solutions Architect and relocate to calgar
 **Challenge**
 fixed powershell path issues to get the CLI running.
 ## Tech stack
-cloud = AWS
-language = python
-tools = Github ,Powershell
+- **cloud:** AWS
+- **language:** python
+- **tools:** Github ,Powershell
 
